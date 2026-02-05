@@ -1,0 +1,18 @@
+public class SmallestTwo {
+    public static void main(String[] args) {
+        int[] arr = {45, 12, 78, 34, 5, 89};
+        int min1 = Integer.MAX_VALUE, min2 = Integer.MAX_VALUE;
+
+        for (int n : arr) {
+            if (n < min1) { 
+                min2 = min1; 
+                min1 = n; 
+            } else if (n < min2 && n != min1) {
+                min2 = n;
+            }
+        }
+
+        System.out.println("Smallest: " + min1);
+        System.out.println("Second Smallest: " + min2);
+    }
+}
